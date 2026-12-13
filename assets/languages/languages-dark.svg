@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="128" viewBox="0 0 920 128" role="img">
+<title>Repository language usage: Python 36.4%, TypeScript 31.3%, HTML 18.6%, JavaScript 8.3%, CSS 5.4%</title>
+<defs><clipPath id="bar"><rect x="12" y="12" width="896" height="18" rx="8"/></clipPath></defs>
+<rect x="12" y="12" width="896" height="18" rx="8" fill="#2A2331"/>
+<g clip-path="url(#bar)">
+<rect x="12.00000" y="12" width="326.02907" height="18" fill="#9B63DE"/>
+<rect x="338.02907" y="12" width="280.69139" height="18" fill="#3178C6"/>
+<rect x="618.72046" y="12" width="166.46209" height="18" fill="#E34C26"/>
+<rect x="785.18254" y="12" width="74.08274" height="18" fill="#F1C40F"/>
+<rect x="859.26529" y="12" width="48.73471" height="18" fill="#397952"/>
+</g>
+<g fill="#F2EFF5" font-family="Google Sans, Arial, sans-serif" font-size="20">
+<circle cx="20.00" cy="60" r="5" fill="#9B63DE"/>
+<text x="32.00" y="66">Python 36.4%</text>
+<circle cx="244.00" cy="60" r="5" fill="#3178C6"/>
+<text x="256.00" y="66">TypeScript 31.3%</text>
+<circle cx="468.00" cy="60" r="5" fill="#E34C26"/>
+<text x="480.00" y="66">HTML 18.6%</text>
+<circle cx="692.00" cy="60" r="5" fill="#F1C40F"/>
+<text x="704.00" y="66">JavaScript 8.3%</text>
+<circle cx="20.00" cy="89" r="5" fill="#397952"/>
+<text x="32.00" y="95">CSS 5.4%</text>
+</g>
+</svg>
